@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portofolio Kirana</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="profile-pic">
+        <img src="img/kirana.jpg" alt="Foto Kirana">
+        <h1 class="tittle">Portofolio Kirana Azahra</h1>
+        
+        <nav>
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#riwayat">Riwayat Sekolah</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#hobi">Hobi</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section id="home" class="animate">
+    <h2>About Me</h2>
+    <div class="profile-pic">
+        <img src="img/kirana2.jpg" alt="Foto Kirana">
+    </div>
+    <p>Halo! Nama saya <strong>Kirana Azahra Aprilya</strong>. 
+       Saya adalah anak pertama dari 2 bersaudara. 
+       Saya memiliki banyak nama panggilan, tetapi saya lebih akrab di sapa dengan nama Kirana, Kiran dan Ara.
+       Saya seorang pelajar di SMK NEGERI 1 MAJALENGKA, 
+       dan saya mengambil jurusan Rekayasa Perangkat Lunak (RPL).
+    </p>
+</section>
+
+
+    <section id="riwayat">
+    <h2>Riwayat Sekolah</h2>
+    <div class="school-container">
+        <div class="school-card">
+            <img src="img/sd.webp" alt="SD Negeri Cikasarung 1">
+            <h3>SD Negeri Cikasarung 1</h3>
+            <p>(2015-2021)</p>
+        </div>
+        <div class="school-card">
+            <img src="img/smp.jpg" alt="SMP Negeri 1 Majalengka">
+            <h3>SMP Negeri 1 Majalengka</h3>
+            <p>(2021-2024)</p>
+        </div>
+        <div class="school-card">
+            <img src="img/smk.jpg" alt="SMK Negeri 1 Majalengka">
+            <h3>SMK Negeri 1 Majalengka</h3>
+            <p>(2024-Sekarang)</p>
+            <div class="school-card animate animate-delay-1">
+            </div>
+            <div class="school-card animate animate-delay-2">
+            </div>
+            <div class="school-card animate animate-delay-3">
+            </div>
+        </div>
+    </div>
+</section>
+
+
+
+
+
+    <section id="skills" class="animate">
+    <h2>Skills</h2>
+    <ul>
+        <li class="animate animate-delay-1">HTML & CSS</li>
+        <li class="animate animate-delay-2">JavaScript Dasar</li>
+        <li class="animate animate-delay-3">Desain Grafis</li>
+    </ul>
+</section>
+
+
+    <section id="hobi">
+    <h2>Hobi</h2>
+    <div class="hobby-container">
+        <div class="hobby-card">
+            <img src="img/au.jpeg" alt="Membaca">
+            <h3>Membaca Alternative Universe</h3>
+        </div>
+        <div class="hobby-card">
+            <img src="img/musik.jpeg" alt="Menulis">
+            <h3>Mendengarkan musik</h3>
+        </div>
+        <div class="hobby-card">
+            <img src="img/traveling.jpg" alt="Traveling">
+            <h3>Traveling</h3>
+            <div class="hobby-card animate animate-delay-1">
+            </div>
+
+        </div>
+    </div>
+</section>
+
+    <section id="contact" class="animate">
+    <h2>Contact</h2>
+    <p>Email: <a href="mailto:kiranaazahra167@gmail.com">kiranaazahra167@gmail.com</a></p>
+    <p>WhatsApp: <a href="https://wa.me/6281563319358" target="_blank">Chat di WhatsApp</a></p>
+    <p>Instagram: <a href="https://instagram.com/krnazhra1" target="_blank">@krnazhra1</a></p>
+</section>
+
+
+    <footer>
+        <p>&copy; 2025 Portofolio Kirana Azahra. All rights reserved.</p>
+    </footer>
+    <script>
+    const animatedElements = document.querySelectorAll('.animate');
+
+    const observer = new IntersectionObserver(entries => {
+        entries.forEach(entry => {
+            if (entry.isIntersecting) {
+                entry.target.style.animationPlayState = 'running';
+                entry.target.classList.add('show');
+            }
+        });
+    }, {
+        threshold: 0.1
+    });
+
+    animatedElements.forEach(el => {
+        el.style.animationPlayState = 'paused';
+        observer.observe(el);
+    });
+</script>
+
+
+</body>
+</html>
